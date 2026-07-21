@@ -6,6 +6,7 @@ import svgr from "vite-plugin-svgr";
 import { imagetools } from "vite-imagetools";
 
 export default defineConfig({
+  base: process.env.SITE_BASE_URL ?? "/",
   plugins: [
     tailwindcss(),
     reactRouter(),

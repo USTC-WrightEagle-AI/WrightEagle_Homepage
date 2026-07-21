@@ -2,31 +2,33 @@ import { Links, Outlet, Scripts, ScrollRestoration } from "react-router";
 
 import "./app.css";
 
+const assetUrl = (path: string) => `${import.meta.env.BASE_URL}${path}`;
+
 export function links() {
   return [
     {
       rel: "icon",
-      href: "/favicon-96x96.png",
+      href: assetUrl("favicon-96x96.png"),
       type: "image/png",
       sizes: "96x96",
     },
     {
       rel: "icon",
-      href: "/favicon.svg",
+      href: assetUrl("favicon.svg"),
       type: "image/svg+xml",
     },
     {
       rel: "shortcut icon",
-      href: "/favicon.ico",
+      href: assetUrl("favicon.ico"),
     },
     {
       rel: "apple-touch-icon",
-      href: "/apple-touch-icon.png",
+      href: assetUrl("apple-touch-icon.png"),
       sizes: "180x180",
     },
     {
       rel: "manifest",
-      href: "/site.webmanifest",
+      href: assetUrl("site.webmanifest"),
     },
   ];
 }

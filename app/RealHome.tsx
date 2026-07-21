@@ -5,6 +5,8 @@ import SocialMedia from "./SocialMedia";
 import { ProtectedEmail } from "./ProtectedMail";
 
 export default function RealHome() {
+  const paperUrl = `${import.meta.env.BASE_URL}WrightEagle_AI_Team_Description_Paper.pdf`;
+
   return (
     <section
       className="h-svh p-6 grid grid-rows-[1fr_auto_1fr] md:flex md:items-center md:justify-center md:h-96 scroll-mt-[72px]"
@@ -21,7 +23,7 @@ export default function RealHome() {
             className="fill-ustc text-ustc"
           />
           <a
-            href="/WrightEagle_AI_Team_Description_Paper.pdf"
+            href={paperUrl}
             className="p-4 mt-2 bg-ustc w-full rounded-xl flex gap-1 justify-center items-center text-white hover:shadow-sm hover:shadow-ustc transition-shadow md:w-fit"
           >
             <DownloadIcon className="size-6 fill-white" />
