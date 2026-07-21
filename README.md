@@ -28,7 +28,7 @@ After pushing to `main`, enable GitHub Pages in the repository settings:
 The workflow builds with:
 
 ```bash
-SITE_BASE_URL=/WrightEagle/ bun run build
+SITE_BASE_URL=/WrightEagle/ SITE_BASENAME=/WrightEagle bun run build
 ```
 
 ## Cloudflare Pages

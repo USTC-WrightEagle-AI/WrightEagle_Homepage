@@ -33,7 +33,14 @@ jobs:
       - name: Build
         env:
           SITE_BASE_URL: /WrightEagle/
+          SITE_BASENAME: /WrightEagle
         run: bun run build
+
+      - name: Normalize GitHub Pages output
+        run: |
+          if [ -d build/client/WrightEagle ]; then
+            cp -a build/client/WrightEagle/. build/client/
+          fi
 
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
