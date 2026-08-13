@@ -32,14 +32,14 @@ jobs:
 
       - name: Build
         env:
-          SITE_BASE_URL: /WrightEagle/
-          SITE_BASENAME: /WrightEagle
+          SITE_BASE_URL: /WrightEagle_Homepage/
+          SITE_BASENAME: /WrightEagle_Homepage
         run: bun run build
 
       - name: Normalize GitHub Pages output
         run: |
-          if [ -d build/client/WrightEagle ]; then
-            cp -a build/client/WrightEagle/. build/client/
+          if [ -d build/client/WrightEagle_Homepage ]; then
+            cp -a build/client/WrightEagle_Homepage/. build/client/
           fi
 
       - name: Upload artifact
