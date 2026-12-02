@@ -7,7 +7,7 @@ import SocialMedia from "./SocialMedia";
 
 export default function Footer() {
   return (
-    <footer className="bg-ustc text-white fill-white overflow-hidden">
+    <footer id="contact" className="bg-ustc text-white fill-white overflow-hidden scroll-mt-32">
       <div className="lg:w-5xl lg:mx-auto">
         <div className="p-4 relative z-0 md:flex md:justify-between md:items-center">
           <div className="md:grow z-20 relative flex flex-col gap-2">
@@ -27,6 +27,14 @@ export default function Footer() {
                 </span>
               </div>
             </address>
+            <div className="mt-2">
+              <p className="font-semibold">Runfeng Lin</p>
+              <p className="text-sm text-white/80">Team Leader &amp; Contact Person</p>
+              <ProtectedEmail
+                mail="bHJmMjA1NDE5NzgyMEBtYWlsLnVzdGMuZWR1LmNu"
+                className="mt-1 block break-all hover:underline underline-offset-4"
+              />
+            </div>
             <div>
               <SocialMedia />
               <ProtectedEmail

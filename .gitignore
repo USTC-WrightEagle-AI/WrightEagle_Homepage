@@ -8,3 +8,6 @@
 
 # Local static export for staff.ustc.edu.cn
 /dist-staff/
+
+# Local video originals; the site embeds YouTube instead.
+/output/video/

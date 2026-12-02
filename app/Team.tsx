@@ -1,15 +1,16 @@
 import Roster from "./Roster";
 import type { Individual } from "./Roster";
-import BoltIcon from "@material-symbols/svg-400/rounded/bolt.svg?react";
 import MasterIcon from "@material-symbols/svg-400/rounded/school.svg?react";
 import MembersIcon from "@material-symbols/svg-400/rounded/groups_2.svg?react";
 import InternsIcon from "@material-symbols/svg-400/rounded/local_florist.svg?react";
+import Picture from "./Picture";
+import TeamPhoto from "./assets/team-2027.jpg?format=avif;webp;jpg&as=picture";
 
 export default function Team() {
   const instructors: Individual[] = [
     {
       name: "Jianmin Ji",
-      title: "Instructor",
+      title: "Principal Investigator (PI)",
       email: "amlhbm1pbkB1c3RjLmVkdS5jbg==",
       homepage: "http://staff.ustc.edu.cn/~jianmin/cv.html",
     },
@@ -22,73 +23,65 @@ export default function Team() {
   ];
   const members: Individual[] = [
     {
-      name: "Yu'ang Xie",
-      title: "Leader",
-      email: "eGlleXVhbmdAbWFpbC51c3RjLmVkdS5jbg==",
-    },
-    {
       name: "Runfeng Lin",
-      email: "bHJmMjA1NDE5NzgyMEBtYWlsLnVzdGMuZWR1LmNuCg==",
-      title: "Member",
+      title: "Team Leader & Contact Person",
+      email: "bHJmMjA1NDE5NzgyMEBtYWlsLnVzdGMuZWR1LmNu",
     },
     {
-      name: "Haohan Geng",
-      email: "Z2hoM0BtYWlsLnVzdGMuZWR1LmNuCg==",
+      name: "Weishuo Sun",
+      email: "c3Vud2Vpc2h1b0BtYWlsLnVzdGMuZWR1LmNu",
       title: "Member",
     },
     {
       name: "Jiahao Li",
-      email: "bGpoMDFAbWFpbC51c3RjLmVkdS5jbgo=",
+      email: "bGpoMDFAbWFpbC51c3RjLmVkdS5jbg==",
       title: "Member",
     },
     {
-      name: "Jiaxuan Lin",
-      email: "a2VkYWxqeEBtYWlsLnVzdGMuZWR1LmNuCg==",
+      name: "Yu'ang Xie",
+      email: "eGlleXVhbmdAbWFpbC51c3RjLmVkdS5jbg==",
       title: "Member",
     },
     {
       name: "Chengtian Hong",
-      email: "aGVsbG9pdHNtZXdvd0BtYWlsLnVzdGMuZWR1LmNuCg==",
+      email: "Y2hlbmd0aWFuaG9uZ0BtYWlsLnVzdGMuZWR1LmNu",
       title: "Member",
     },
     {
-      name: "Likun Cui",
-      email: "dXN0Y2Nsa0BtYWlsLnVzdGMuZWR1LmNuCg==",
+      name: "Guohua Zhao",
+      email: "emdoMTAxNkBtYWlsLnVzdGMuZWR1LmNu",
       title: "Member",
     },
     {
-      name: "Sicheng Huang",
-      email: "cmF5bW9uZGh1YW5nQG1haWwudXN0Yy5lZHUuY24K",
+      name: "Zhiyong Pan",
+      email: "cHp5LmhlbmFuQG1haWwudXN0Yy5lZHUuY24=",
       title: "Member",
     },
     {
-      name: "Hu Zhang",
-      email: "emgwQG1haWwudXN0Yy5lZHUuY24K",
+      name: "Zitian Wang",
+      email: "enQwMzEzQG1haWwudXN0Yy5lZHUuY24=",
       title: "Member",
     },
     {
-      name: "Yanshen Hu",
-      email: "aHlhbnNoZW43MTdAbWFpbC51c3RjLmVkdS5jbgo=",
+      name: "Changzheng Xu",
+      email: "eGNyekBtYWlsLnVzdGMuZWR1LmNu",
       title: "Member",
     },
     {
-      name: "Weishuo Sun",
-      email: "c3Vud2Vpc2h1b0BtYWlsLnVzdGMuZWR1LmNuCg==",
+      name: "Junjie Zhao",
+      email: "emoyMzRAbWFpbC51c3RjLmVkdS5jbg==",
       title: "Member",
     },
     {
-      name: "Liang Yi",
-      email: "eWlsMTU4QG1haWwudXN0Yy5lZHUuY24=",
+      name: "Jiaxuan Lin",
+      email: "a2VkYWxqeEBtYWlsLnVzdGMuZWR1LmNu",
       title: "Member",
     },
-  ];
-  const juniors: Individual[] = [
-    { name: "Feiran Yu", email: "eXVmZWlyYW5AbWFpbC51c3RjLmVkdS5jbgo=" },
-    { name: "Zihan Zuo", email: "eXV6dTM5Mjl6dW9AbWFpbC51c3RjLmVkdS5jbgo=" },
-    { name: "Manyi Zhang", email: "emhhbmdtYW55aUBtYWlsLnVzdGMuZWR1LmNuCg==" },
-    { name: "Mingzhu Chen", email: "Y2hlbm1pbmd6aHVAbWFpbC51c3RjLmVkdS5jbgo=" },
-    { name: "Jinrui Liu", email: "bGpyMTE0NTE0QG1haWwudXN0Yy5lZHUuY24=" },
-    { name: "Feng Wang", email: "d2FuZ2ZlbmdAbWFpbC51c3RjLmVkdS5jbg==" },
+    {
+      name: "Haohan Geng",
+      email: "Z2hoM0BtYWlsLnVzdGMuZWR1LmNu",
+      title: "Member",
+    },
   ];
   const interns: Individual[] = [
     {
@@ -99,7 +92,7 @@ export default function Team() {
     {
       name: "Linge Li",
       email: "bGluZ2VsaTQyMEBnbWFpbC5jb20=",
-      school: "Shanghai Pinghe Shcool",
+      school: "Shanghai Pinghe School",
     },
   ];
   return (
@@ -109,15 +102,20 @@ export default function Team() {
         title="Instructors"
         icon={<MasterIcon className="size-8" />}
       />
+      <figure className="px-6 pt-6 pb-8">
+        <Picture
+          picture={TeamPhoto}
+          className="block w-full overflow-hidden rounded-lg [&_img]:h-auto [&_img]:w-full"
+          alt="WrightEagle.AI team members standing with the Shihe R1 Pro robot in the laboratory"
+        />
+        <figcaption className="mt-3 text-center text-sm text-secondary">
+          WrightEagle.AI 2027 team members with the Shihe R1 Pro.
+        </figcaption>
+      </figure>
       <Roster
         individuals={members}
         title="Members"
         icon={<MembersIcon className="size-8" />}
-      />
-      <Roster
-        individuals={juniors}
-        title="Juniors"
-        icon={<BoltIcon className="size-8" />}
       />
       <Roster
         individuals={interns}

@@ -1,4 +1,4 @@
-import { Links, Outlet, Scripts, ScrollRestoration } from "react-router";
+import { Links, Meta, Outlet, Scripts, ScrollRestoration } from "react-router";
 
 import "./app.css";
 
@@ -40,8 +40,8 @@ export function Layout({ children }: { children: React.ReactNode }) {
         <meta charSet="utf-8" />
         <meta name="viewport" content="width=device-width, initial-scale=1" />
         <meta name="apple-mobile-web-app-title" content="WrightEagle.AI" />
+        <Meta />
         <Links />
-        <title>WrightEagle.AI</title>
       </head>
       <body>
         {children}

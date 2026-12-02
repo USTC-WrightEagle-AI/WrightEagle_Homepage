@@ -1,5 +1,9 @@
 @import "tailwindcss";
 
+section[id] {
+  scroll-margin-top: 8rem;
+}
+
 @theme {
   --animate-slow-bounce: slow-bounce 2s infinite;
   @keyframes slow-bounce {

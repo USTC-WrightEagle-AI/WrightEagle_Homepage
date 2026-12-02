@@ -1,39 +1,43 @@
-import DownIcon from "@material-symbols/svg-400/rounded/keyboard_arrow_down.svg?react";
+import HistoryIcon from "@material-symbols/svg-400/rounded/history.svg?react";
 import DownloadIcon from "@material-symbols/svg-400/rounded/file_save.svg?react";
 import WrightEagle from "./assets/wrighteagle.svg?react";
 import SocialMedia from "./SocialMedia";
 import { ProtectedEmail } from "./ProtectedMail";
 
 export default function RealHome() {
-  const paperUrl = `${import.meta.env.BASE_URL}WrightEagle_AI_Team_Description_Paper.pdf`;
-
   return (
     <section
-      className="h-svh p-6 grid grid-rows-[1fr_auto_1fr] md:flex md:items-center md:justify-center md:h-96 scroll-mt-[72px]"
+      className="px-6 py-10 md:py-16 scroll-mt-32"
       id="home"
     >
-      <div className="row-2 flex flex-col items-center md:flex-row-reverse md:h-fit md:items-center md:justify-around md:w-full">
-        <WrightEagle className="size-80 fill-ustc dark:fill-white" />
-        <div className="max-w-[320px] md:w-fit">
+      <div className="flex flex-col items-center gap-8 md:flex-row-reverse md:justify-between">
+        <WrightEagle className="w-44 max-w-full h-auto fill-ustc dark:fill-white md:w-64" role="img" aria-label="WrightEagle.AI team emblem" />
+        <div className="w-full min-w-0 md:w-auto">
+          <p className="mb-3 text-ustc font-medium">RoboCup@Home 2027</p>
+          <h1 className="text-4xl font-semibold sm:text-5xl">WrightEagle.AI</h1>
+          <p className="mt-4 mb-6 max-w-md text-secondary">University of Science and Technology of China</p>
           <SocialMedia />
-          <h2 className="text-3xl">Welcome!</h2>
-          <p className="text-secondary">Best regards from WrightEagle.AI!</p>
           <ProtectedEmail
             mail="d3JpZ2h0ZWFnbGVhaUBnbWFpbC5jb20="
-            className="fill-ustc text-ustc"
+            className="mt-3 block break-all fill-ustc text-ustc"
           />
-          <a
-            href={paperUrl}
-            className="p-4 mt-2 bg-ustc w-full rounded-xl flex gap-1 justify-center items-center text-white hover:shadow-sm hover:shadow-ustc transition-shadow md:w-fit"
-          >
-            <DownloadIcon className="size-6 fill-white" />
-            Team Description Paper
-          </a>
+          <div className="mt-6 flex flex-wrap items-center gap-4">
+            <a
+              href={`${import.meta.env.BASE_URL}WrightEagle_AI_TDP_2027.pdf`}
+              className="inline-flex max-w-full items-center justify-center gap-2 rounded-lg bg-ustc px-4 py-3 text-center text-white hover:shadow-sm hover:shadow-ustc transition-shadow"
+            >
+              <DownloadIcon className="size-5 shrink-0 fill-current" aria-hidden="true" />
+              <span>2027 Team Description Paper</span>
+            </a>
+            <a
+              href="#past-seasons"
+              className="inline-flex items-center gap-2 text-ustc underline underline-offset-4"
+            >
+              <HistoryIcon className="size-5 fill-current" aria-hidden="true" />
+              Past Seasons
+            </a>
+          </div>
         </div>
-      </div>
-      <div className="flex flex-col justify-end items-center row-3 animate-slow-bounce md:hidden">
-        <div className="text-center">Scorll down for more information</div>
-        <DownIcon className="size-8" />
       </div>
     </section>
   );

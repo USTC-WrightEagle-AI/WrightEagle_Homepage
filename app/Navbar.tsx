@@ -1,18 +1,27 @@
-export default function Navbar({ items }: { items: string[] }) {
+export default function Navbar({
+  items,
+  season,
+}: {
+  items: { label: string; href: string }[];
+  season: string;
+}) {
   return (
-    <header className="hidden lg:grid p-6 grid-cols-[1fr_auto_1fr] sticky top-0 backdrop-blur-xl backdrop-saturate-180 bg-white/80 dark:bg-black/50 z-10 w-full">
-      <div className="mr-4">
-        <a href={import.meta.env.BASE_URL}>WrightEagle.AI</a>
+    <header className="sticky top-0 z-20 w-full border-b border-neutral-200 bg-white/95 backdrop-blur-xl dark:border-neutral-800 dark:bg-black/95">
+      <div className="mx-auto flex max-w-6xl flex-wrap items-center gap-x-8 gap-y-3 px-6 py-3">
+        <div className="flex shrink-0 items-center gap-3">
+          <a href={import.meta.env.BASE_URL} className="font-semibold">WrightEagle.AI</a>
+          <span className="border-l border-neutral-300 pl-3 text-sm text-secondary dark:border-neutral-700">{season}</span>
+        </div>
+        <nav aria-label="Main navigation" className="min-w-0 basis-full overflow-x-auto pb-1 xl:flex-1 xl:basis-0">
+          <ul className="flex w-max min-w-full gap-5 text-sm xl:justify-end">
+            {items.map((item) => (
+              <li key={item.href} className="shrink-0">
+                <a href={item.href} className="hover:text-ustc hover:underline underline-offset-4">{item.label}</a>
+              </li>
+            ))}
+          </ul>
+        </nav>
       </div>
-      <nav className="col-2">
-        <ul className="flex gap-4 justify-center">
-          {items.map((v) => (
-            <li key={`nav-${v}`} className="w-fit">
-              <a href={`#${v.toLocaleLowerCase()}`}>{v}</a>
-            </li>
-          ))}
-        </ul>
-      </nav>
-      </header>
+    </header>
   );
 }

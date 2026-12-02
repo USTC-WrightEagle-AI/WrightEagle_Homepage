@@ -1,40 +1,45 @@
 import About from "./About";
-import Competitions from "./Competitions";
 import Container from "./Container";
 import Footer from "./Footer";
-import Github from "./Github";
 import Media from "./Media";
 import Navbar from "./Navbar";
+import PastSeasons from "./PastSeasons";
 import Publications from "./Publications";
 import RealHome from "./RealHome";
 import Robots from "./Robots";
 import Team from "./Team";
 
+export function meta() {
+  return [
+    { title: "WrightEagle.AI | RoboCup@Home 2027" },
+    { name: "description", content: "WrightEagle.AI at the University of Science and Technology of China. RoboCup@Home 2027 and past seasons." },
+  ];
+}
+
 export default function Home() {
   const topic = [
-    "Home",
-    "About",
-    "Competitions",
-    "Instructors",
-    "Members",
-    "Juniors",
-    "Robots",
-    "Publications",
-    "Media",
-    "GitHub",
+    { label: "Home", href: "#home" },
+    { label: "About", href: "#about" },
+    { label: "Robots", href: "#robots" },
+    { label: "Demo", href: "#demo" },
+    { label: "Instructors", href: "#instructors" },
+    { label: "Members", href: "#members" },
+    { label: "Interns", href: "#interns" },
+    { label: "Publications", href: "#publications" },
+    { label: "Past Seasons", href: "#past-seasons" },
+    { label: "Contact", href: "#contact" },
   ];
   return (
     <>
-      <Navbar items={topic} />
+      <Navbar items={topic} season="2027" />
       <Container>
         <RealHome />
         <About />
-        <Competitions />
-        <Team />
         <Robots />
-        <Publications />
         <Media />
-        <Github />
+        <Team />
+        <Publications />
+        <PastSeasons />
       </Container>
       <Footer />
     </>

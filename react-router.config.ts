@@ -6,6 +6,6 @@ export default {
   basename,
   ssr: false,
   async prerender() {
-    return ["/"];
+    return ["/", "/archive/2026/"];
   },
 } satisfies Config;
