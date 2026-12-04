@@ -83,11 +83,6 @@ export default function Team() {
       title: "Member",
     },
     {
-      name: "Jiaxuan Lin",
-      email: "a2VkYWxqeEBtYWlsLnVzdGMuZWR1LmNu",
-      title: "Member",
-    },
-    {
       name: "Haohan Geng",
       email: "Z2hoM0BtYWlsLnVzdGMuZWR1LmNu",
       title: "Member",
