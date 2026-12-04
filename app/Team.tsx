@@ -28,23 +28,28 @@ export default function Team() {
       email: "bHJmMjA1NDE5NzgyMEBtYWlsLnVzdGMuZWR1LmNu",
     },
     {
-      name: "Weishuo Sun",
-      email: "c3Vud2Vpc2h1b0BtYWlsLnVzdGMuZWR1LmNu",
-      title: "Member",
-    },
-    {
       name: "Jiahao Li",
       email: "bGpoMDFAbWFpbC51c3RjLmVkdS5jbg==",
       title: "Member",
     },
     {
-      name: "Yu'ang Xie",
-      email: "eGlleXVhbmdAbWFpbC51c3RjLmVkdS5jbg==",
+      name: "Ziyang Feng",
+      email: "Znp5NjE3QG1haWwudXN0Yy5lZHUuY24=",
       title: "Member",
     },
     {
-      name: "Chengtian Hong",
-      email: "Y2hlbmd0aWFuaG9uZ0BtYWlsLnVzdGMuZWR1LmNu",
+      name: "Zenghuan Zhu",
+      email: "dHlsZXJ6aEBtYWlsLnVzdGMuZWR1LmNu",
+      title: "Member",
+    },
+    {
+      name: "Weishuo Sun",
+      email: "c3Vud2Vpc2h1b0BtYWlsLnVzdGMuZWR1LmNu",
+      title: "Member",
+    },
+    {
+      name: "Yu'ang Xie",
+      email: "eGlleXVhbmdAbWFpbC51c3RjLmVkdS5jbg==",
       title: "Member",
     },
     {
@@ -55,6 +60,11 @@ export default function Team() {
     {
       name: "Zhiyong Pan",
       email: "cHp5LmhlbmFuQG1haWwudXN0Yy5lZHUuY24=",
+      title: "Member",
+    },
+    {
+      name: "Chengtian Hong",
+      email: "Y2hlbmd0aWFuaG9uZ0BtYWlsLnVzdGMuZWR1LmNu",
       title: "Member",
     },
     {
