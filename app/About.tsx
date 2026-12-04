@@ -21,6 +21,10 @@ export default function About() {
           rebuilding our robotic software system through artificial intelligence
           technologies.
         </p>
+        <p>
+          WrightEagle.AI participated in the RoboCup@Home Open Platform League
+          at RoboCup 2026 in Incheon, South Korea.
+        </p>
       </div>
     </section>
   );
